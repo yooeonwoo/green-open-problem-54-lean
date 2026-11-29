@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+type: software
+title: "Ben Green's Open Problem 54 (Talagrand's Convexity Conjecture; Hua–Song–Tudose 2026) in Lean 4"
+authors:
+  - family-names: "Yoo"
+    given-names: "Eonwoo"
+    orcid: "https://orcid.org/0009-0007-9145-8904"
+repository-code: "https://github.com/yooeonwoo/green-open-problem-54-lean"
+url: "https://github.com/yooeonwoo/green-open-problem-54-lean"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-11-29"
+identifiers:
+  - type: url
+    value: "https://palomar-registry.org/entry?id=PALOMAR-2026-11-28-000082&version=1"
+    description: "Palomar registry record PALOMAR-2026-11-28-000082 (version 1)"
+abstract: >-
+  A complete, sorry-free Lean 4 / Mathlib formalization proving Ben Green's Open
+  Problem 54 (Michel Talagrand's convexity conjecture): for every balanced
+  compact set K in R^N with standard infinite-dimensional Gaussian measure
+  gamma_inf(K) >= 0.99, the ten-fold sumset 10K contains a compact convex subset
+  C with gamma_inf(C) >= 0.01. This matches Green54.green_54 and
+  Green54.gaussianMeasureInf from google-deepmind/formal-conjectures verbatim in
+  both namespace and type. Following the framework of Hua–Song–Tudose
+  (arXiv:2605.10908, 2026) and Talagrand's Hahn–Banach separation method, the
+  proof formalizes ultrafilter Kuratowski/Blaschke convex limits, geometric
+  Hahn–Banach and Riesz–Markov–Kakutani separation on R^N, cubical
+  discretization, coercive softmax entropic martingale couplings, and closes the
+  finite-dimensional Two-Gaussians decomposition unconditionally without
+  Monge–Ampere PDE regularity or continuous-time Ito calculus by proving the
+  Prekopa–Leindler inequality, conditional covariance contraction along the
+  Gaussian heat semigroup, a discrete Gaussian bridge martingale with
+  opposite-sign independent Gaussian compensators, characteristic-function
+  convergence to standard Gaussians, and a weak coupling limit.
+keywords:
+  - "Lean 4"
+  - "Mathlib"
+  - "formal verification"
+  - "formalized mathematics"
+  - "Green's 100 open problems"
+  - "Talagrand's convexity conjecture"
+  - "Gaussian measure"

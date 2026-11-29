@@ -1,0 +1,48 @@
+{
+  "title": "Ben Green's Open Problem 54 (Talagrand's Convexity Conjecture; Hua–Song–Tudose 2026) in Lean 4",
+  "description": "<p>A complete, sorry-free Lean 4 / Mathlib formalization proving Ben Green's Open Problem 54 (Michel Talagrand's convexity conjecture): for every balanced compact set K in R^N with standard infinite-dimensional Gaussian measure gamma_inf(K) &gt;= 0.99, the ten-fold sumset 10K contains a compact convex subset C with gamma_inf(C) &gt;= 0.01. This matches Green54.green_54 and Green54.gaussianMeasureInf from google-deepmind/formal-conjectures verbatim in both namespace and type. Following the framework of Hua–Song–Tudose (arXiv:2605.10908, 2026) and Talagrand's Hahn–Banach separation method, the proof formalizes ultrafilter Kuratowski/Blaschke convex limits, geometric Hahn–Banach and Riesz–Markov–Kakutani separation on R^N, cubical discretization, coercive softmax entropic martingale couplings, and closes the finite-dimensional Two-Gaussians decomposition unconditionally without Monge–Ampere PDE regularity or continuous-time Ito calculus by proving the Prekopa–Leindler inequality, conditional covariance contraction along the Gaussian heat semigroup, a discrete Gaussian bridge martingale with opposite-sign independent Gaussian compensators, characteristic-function convergence to standard Gaussians, and a weak coupling limit.</p>\n<p>Palomar registry record: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-11-28-000082&amp;version=1\">PALOMAR-2026-11-28-000082</a> (version 1), registered at source commit <code>412f44609e13bbad6ef1d34ff022446d562326f6</code>. Release v1.0.0 adds only the citation metadata files (.zenodo.json, CITATION.cff) on top of that commit; the Lean sources are unchanged.</p>\n<p>Classification: arXiv math.PR, math.FA, math.MG; MSC2020 60G15, 52A23, 46B09, 60E15.</p>\n<p>Sources: D. Hua, A. Song, S. Tudose, “On Talagrand's convexity conjecture” (https://arxiv.org/abs/2605.10908) [adapted]; A. Song, “Sum of Gaussian vectors and large sets” (https://arxiv.org/abs/2602.22342) [background]; Michel Talagrand, “Are all sets of positive measure essentially convex?” (https://doi.org/10.1007/978-3-0348-9090-8_26) [adapted]; Ben Green, “100 open problems (Problem 54)” (https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf) [background]; Luis A. Caffarelli, “Monotonicity properties of optimal transportation and the FKG and related inequalities” (https://doi.org/10.1007/s002200000257) [background].</p>\n<p>Developed with AI assistance under human direction; models, tooling and contributor roles are documented in the automation section of formalization.yaml and in the README.</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "Yoo, Eonwoo",
+      "orcid": "0009-0007-9145-8904"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "formalized mathematics",
+    "Green's 100 open problems",
+    "Talagrand's convexity conjecture",
+    "Gaussian measure"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://arxiv.org/abs/2605.10908",
+      "relation": "isDerivedFrom"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2602.22342",
+      "relation": "references"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/978-3-0348-9090-8_26",
+      "relation": "isDerivedFrom"
+    },
+    {
+      "identifier": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf",
+      "relation": "references"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s002200000257",
+      "relation": "references"
+    },
+    {
+      "identifier": "https://palomar-registry.org/entry?id=PALOMAR-2026-11-28-000082&version=1",
+      "relation": "isDescribedBy"
+    }
+  ]
+}
