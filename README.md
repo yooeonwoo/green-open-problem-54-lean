@@ -1,5 +1,7 @@
 # Ben Green's Open Problem 54 (Talagrand's Convexity Conjecture) in Lean 4
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24642425.svg)](https://doi.org/10.5281/zenodo.24642425)
+
 A complete, sorry-free Lean 4 (`v4.35.0-rc2` / Mathlib `v4.35.0-rc2`) formalization of Ben Green's Open Problem 54 (Michel Talagrand's convexity conjecture, resolved by D. Hua, A. Song, and S. Tudose, `arXiv:2605.10908`, 2026):
 
 > **Theorem (`Green54.green_54`).**
